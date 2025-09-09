@@ -1,0 +1,10 @@
+snap_check_results.json
+client_secret.json
+token.json
+saved_urls.json
+last_snap.json
+uploaded_videos.json
+download_results.json
+*.log
+/node_modules/
+dist/
