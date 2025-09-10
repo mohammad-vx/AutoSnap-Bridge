@@ -15,7 +15,7 @@ from telegram.ext import (
 )
 
 # 🎯 ضع هنا توكن البوت من @BotFather
-TELEGRAM_BOT_TOKEN = "----------"
+TELEGRAM_BOT_TOKEN = "8167641963:AAGO7AJFzpedPuEp8EcY5l3jbLGA0EKGrCQ"
 # 🎯 ضع هنا معرفك (USER ID) لتلقي الإشعارات — احصل عليه من @userinfobot
 YOUR_TELEGRAM_ID = 1265605828  # ⚠️ استبدل هذا برقمك الحقيقي
 

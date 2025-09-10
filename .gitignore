@@ -1,3 +1,4 @@
+# ملفات JSON المؤقتة أو الخاصة
 snap_check_results.json
 client_secret.json
 token.json
@@ -5,6 +6,10 @@ saved_urls.json
 last_snap.json
 uploaded_videos.json
 download_results.json
+
+# أي ملفات سجل (logs)
 *.log
+
+# مجلدات node_modules وdist
 /node_modules/
 dist/
